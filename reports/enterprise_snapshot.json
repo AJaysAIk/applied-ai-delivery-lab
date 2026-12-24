@@ -1,0 +1,209 @@
+{
+  "customers": [
+    {
+      "id": 1,
+      "email": "alex@example.test",
+      "company": "Synthetic One"
+    },
+    {
+      "id": 2,
+      "email": "bea@example.test",
+      "company": "Synthetic One"
+    },
+    {
+      "id": 3,
+      "email": "casey@example.test",
+      "company": "Synthetic Two"
+    }
+  ],
+  "identities": [
+    {
+      "source": "crm",
+      "source_id": "c4",
+      "customer_id": 3,
+      "sequence": 1
+    },
+    {
+      "source": "crm",
+      "source_id": "c9",
+      "customer_id": 1,
+      "sequence": 1
+    },
+    {
+      "source": "marketing",
+      "source_id": "m1",
+      "customer_id": 1,
+      "sequence": 3
+    },
+    {
+      "source": "marketing",
+      "source_id": "m2",
+      "customer_id": 2,
+      "sequence": 1
+    }
+  ],
+  "receipts": [
+    {
+      "event_id": "e1",
+      "payload": "{\"company\":\"Synthetic One\",\"email\":\"alex@example.test\",\"event_id\":\"e1\",\"sequence\":1,\"source\":\"marketing\",\"source_id\":\"m1\"}",
+      "outcome": "{\"state\": \"accepted\", \"customer_id\": 1}"
+    },
+    {
+      "event_id": "e2",
+      "payload": "{\"company\":\"Synthetic One\",\"email\":\" ALEX@example.test \",\"event_id\":\"e2\",\"sequence\":1,\"source\":\"crm\",\"source_id\":\"c9\"}",
+      "outcome": "{\"state\": \"accepted\", \"customer_id\": 1}"
+    },
+    {
+      "event_id": "e3",
+      "payload": "{\"company\":\"Synthetic One\",\"email\":\"bea@example.test\",\"event_id\":\"e3\",\"sequence\":1,\"source\":\"marketing\",\"source_id\":\"m2\"}",
+      "outcome": "{\"state\": \"accepted\", \"customer_id\": 2}"
+    },
+    {
+      "event_id": "e4",
+      "payload": "{\"company\":\"Synthetic Two\",\"email\":\"casey@example.test\",\"event_id\":\"e4\",\"sequence\":1,\"source\":\"crm\",\"source_id\":\"c4\"}",
+      "outcome": "{\"state\": \"accepted\", \"customer_id\": 3}"
+    },
+    {
+      "event_id": "e5",
+      "payload": "{\"company\":\"Synthetic One\",\"email\":\"alex@example.test\",\"event_id\":\"e5\",\"sequence\":3,\"source\":\"marketing\",\"source_id\":\"m1\"}",
+      "outcome": "{\"state\": \"accepted\", \"customer_id\": 1}"
+    },
+    {
+      "event_id": "e6",
+      "payload": "{\"company\":\"Synthetic One\",\"email\":\"alex@example.test\",\"event_id\":\"e6\",\"sequence\":2,\"source\":\"marketing\",\"source_id\":\"m1\"}",
+      "outcome": "{\"state\": \"stale\", \"customer_id\": 1}"
+    },
+    {
+      "event_id": "e7",
+      "payload": "{\"company\":\"Synthetic Three\",\"email\":\"not-an-email\",\"event_id\":\"e7\",\"sequence\":1,\"source\":\"marketing\",\"source_id\":\"m3\"}",
+      "outcome": "{\"state\": \"quarantined\", \"reason\": \"invalid_email\"}"
+    },
+    {
+      "event_id": "e8",
+      "payload": "{\"company\":\"\",\"email\":\"drew@example.test\",\"event_id\":\"e8\",\"sequence\":1,\"source\":\"crm\",\"source_id\":\"c8\"}",
+      "outcome": "{\"state\": \"quarantined\", \"reason\": \"missing_company\"}"
+    }
+  ],
+  "review_queue": [
+    {
+      "event_id": "e7",
+      "reason": "invalid_email",
+      "payload": "{\"company\":\"Synthetic Three\",\"email\":\"not-an-email\",\"event_id\":\"e7\",\"sequence\":1,\"source\":\"marketing\",\"source_id\":\"m3\"}"
+    },
+    {
+      "event_id": "e8",
+      "reason": "missing_company",
+      "payload": "{\"company\":\"\",\"email\":\"drew@example.test\",\"event_id\":\"e8\",\"sequence\":1,\"source\":\"crm\",\"source_id\":\"c8\"}"
+    }
+  ],
+  "outbox": [
+    {
+      "id": 1,
+      "event_id": "e1",
+      "customer_id": 1,
+      "state": "done",
+      "attempts": 2,
+      "next_tick": 2
+    },
+    {
+      "id": 2,
+      "event_id": "e2",
+      "customer_id": 1,
+      "state": "done",
+      "attempts": 2,
+      "next_tick": 2
+    },
+    {
+      "id": 3,
+      "event_id": "e3",
+      "customer_id": 2,
+      "state": "done",
+      "attempts": 2,
+      "next_tick": 2
+    },
+    {
+      "id": 4,
+      "event_id": "e4",
+      "customer_id": 3,
+      "state": "done",
+      "attempts": 2,
+      "next_tick": 2
+    },
+    {
+      "id": 5,
+      "event_id": "e5",
+      "customer_id": 1,
+      "state": "done",
+      "attempts": 2,
+      "next_tick": 2
+    }
+  ],
+  "destination": [
+    {
+      "event_id": "e1",
+      "customer_id": 1
+    },
+    {
+      "event_id": "e2",
+      "customer_id": 1
+    },
+    {
+      "event_id": "e3",
+      "customer_id": 2
+    },
+    {
+      "event_id": "e4",
+      "customer_id": 3
+    },
+    {
+      "event_id": "e5",
+      "customer_id": 1
+    }
+  ],
+  "procurement": [
+    {
+      "request_id": "P-SYN-1",
+      "payload": "{\"amount\": \"12500.00\", \"currency\": \"GBP\", \"request_id\": \"P-SYN-1\", \"requester\": \"requester\", \"risk\": \"high\", \"supplier\": \"Synthetic Supplier\"}",
+      "required": "[\"manager\", \"finance\", \"executive\", \"legal\"]",
+      "approvals": "{\"manager\": \"synthetic-manager\", \"finance\": \"synthetic-finance\", \"executive\": \"synthetic-executive\", \"legal\": \"synthetic-legal\"}",
+      "state": "approved"
+    }
+  ],
+  "audit": [
+    {
+      "id": 1,
+      "request_id": "P-SYN-1",
+      "action": "submitted",
+      "actor": "requester",
+      "detail": "[\"manager\", \"finance\", \"executive\", \"legal\"]"
+    },
+    {
+      "id": 2,
+      "request_id": "P-SYN-1",
+      "action": "approved_role",
+      "actor": "synthetic-manager",
+      "detail": "manager"
+    },
+    {
+      "id": 3,
+      "request_id": "P-SYN-1",
+      "action": "approved_role",
+      "actor": "synthetic-finance",
+      "detail": "finance"
+    },
+    {
+      "id": 4,
+      "request_id": "P-SYN-1",
+      "action": "approved_role",
+      "actor": "synthetic-executive",
+      "detail": "executive"
+    },
+    {
+      "id": 5,
+      "request_id": "P-SYN-1",
+      "action": "approved_role",
+      "actor": "synthetic-legal",
+      "detail": "legal"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "lab-device-ops",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=24"},
+  "scripts": {
+    "test": "node --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && vite build",
+    "start": "node src/server.ts",
+    "dev": "vite --host 127.0.0.1",
+    "evidence": "node src/evidence.ts"
+  },
+  "dependencies": {"graphql": "16.12.0", "react": "18.3.1", "react-dom": "18.3.1"},
+  "devDependencies": {"@types/node": "24.10.1", "@types/react": "18.3.27", "@types/react-dom": "18.3.7", "typescript": "5.9.3", "vite": "5.4.21"}
+}

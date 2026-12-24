@@ -1,0 +1,34 @@
+{
+  "setting": "Independent local simulator; no physical device, MQTT broker, cloud or clinical validation",
+  "accepted": "accepted",
+  "replay": "replay",
+  "stale": "stale",
+  "secondRunBlocked": true,
+  "graphQL": {
+    "devices": [
+      {
+        "id": "sim-1",
+        "sequence": 2,
+        "status": "fault",
+        "temperature": 37
+      }
+    ],
+    "runs": [
+      {
+        "id": "R1",
+        "device": "sim-1",
+        "protocol": "growth-v1",
+        "state": "faulted"
+      }
+    ],
+    "auditCount": 4
+  },
+  "errors": [],
+  "database": "SQLite",
+  "stack": [
+    "TypeScript",
+    "Node.js",
+    "React",
+    "GraphQL"
+  ]
+}

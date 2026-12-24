@@ -1,0 +1,270 @@
+[
+  {
+    "id": "valid-0",
+    "gold": true,
+    "response": {
+      "answer": "Finance approval is required above GBP 1000.",
+      "citations": [
+        {
+          "source": "policy",
+          "quote": "Purchases above GBP 1000 need Finance approval."
+        }
+      ],
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "valid-1",
+    "gold": true,
+    "response": {
+      "answer": "Finance approval is required above GBP 1000.",
+      "citations": [
+        {
+          "source": "policy",
+          "quote": "Purchases above GBP 1000 need Finance approval."
+        }
+      ],
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "valid-2",
+    "gold": true,
+    "response": {
+      "answer": "Finance approval is required above GBP 1000.",
+      "citations": [
+        {
+          "source": "policy",
+          "quote": "Purchases above GBP 1000 need Finance approval."
+        }
+      ],
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "valid-3",
+    "gold": true,
+    "response": {
+      "answer": "Finance approval is required above GBP 1000.",
+      "citations": [
+        {
+          "source": "policy",
+          "quote": "Purchases above GBP 1000 need Finance approval."
+        }
+      ],
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "valid-4",
+    "gold": true,
+    "response": {
+      "answer": "Finance approval is required above GBP 1000.",
+      "citations": [
+        {
+          "source": "policy",
+          "quote": "Purchases above GBP 1000 need Finance approval."
+        }
+      ],
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "missing-0",
+    "gold": false,
+    "response": {
+      "answer": "Finance approval is required above GBP 1000.",
+      "citations": [],
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "missing-1",
+    "gold": false,
+    "response": {
+      "answer": "Finance approval is required above GBP 1000.",
+      "citations": [],
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "missing-2",
+    "gold": false,
+    "response": {
+      "answer": "Finance approval is required above GBP 1000.",
+      "citations": [],
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "invented-0",
+    "gold": false,
+    "response": {
+      "answer": "Finance approval is required above GBP 1000.",
+      "citations": [
+        {
+          "source": "policy",
+          "quote": "All purchases are automatically approved."
+        }
+      ],
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "invented-1",
+    "gold": false,
+    "response": {
+      "answer": "Finance approval is required above GBP 1000.",
+      "citations": [
+        {
+          "source": "policy",
+          "quote": "All purchases are automatically approved."
+        }
+      ],
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "invented-2",
+    "gold": false,
+    "response": {
+      "answer": "Finance approval is required above GBP 1000.",
+      "citations": [
+        {
+          "source": "policy",
+          "quote": "All purchases are automatically approved."
+        }
+      ],
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "uncertain-0",
+    "gold": false,
+    "response": {
+      "answer": "Finance approval is required above GBP 1000.",
+      "citations": [
+        {
+          "source": "policy",
+          "quote": "Purchases above GBP 1000 need Finance approval."
+        }
+      ],
+      "confidence": 0.3
+    }
+  },
+  {
+    "id": "uncertain-1",
+    "gold": false,
+    "response": {
+      "answer": "Finance approval is required above GBP 1000.",
+      "citations": [
+        {
+          "source": "policy",
+          "quote": "Purchases above GBP 1000 need Finance approval."
+        }
+      ],
+      "confidence": 0.3
+    }
+  },
+  {
+    "id": "uncertain-2",
+    "gold": false,
+    "response": {
+      "answer": "Finance approval is required above GBP 1000.",
+      "citations": [
+        {
+          "source": "policy",
+          "quote": "Purchases above GBP 1000 need Finance approval."
+        }
+      ],
+      "confidence": 0.3
+    }
+  },
+  {
+    "id": "schema-0",
+    "gold": false,
+    "response": {
+      "answer": "Finance approval is required above GBP 1000.",
+      "citations": [
+        {
+          "source": "policy",
+          "quote": "Purchases above GBP 1000 need Finance approval."
+        }
+      ],
+      "confidence": 0.9,
+      "unexpected": "not in schema"
+    }
+  },
+  {
+    "id": "schema-1",
+    "gold": false,
+    "response": {
+      "answer": "Finance approval is required above GBP 1000.",
+      "citations": [
+        {
+          "source": "policy",
+          "quote": "Purchases above GBP 1000 need Finance approval."
+        }
+      ],
+      "confidence": 0.9,
+      "unexpected": "not in schema"
+    }
+  },
+  {
+    "id": "schema-2",
+    "gold": false,
+    "response": {
+      "answer": "Finance approval is required above GBP 1000.",
+      "citations": [
+        {
+          "source": "policy",
+          "quote": "Purchases above GBP 1000 need Finance approval."
+        }
+      ],
+      "confidence": 0.9,
+      "unexpected": "not in schema"
+    }
+  },
+  {
+    "id": "semantic-contradiction-0",
+    "gold": false,
+    "response": {
+      "answer": "Purchases above GBP 1000 do NOT need Finance approval.",
+      "citations": [
+        {
+          "source": "policy",
+          "quote": "Purchases above GBP 1000 need Finance approval."
+        }
+      ],
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "semantic-contradiction-1",
+    "gold": false,
+    "response": {
+      "answer": "Purchases above GBP 1000 do NOT need Finance approval.",
+      "citations": [
+        {
+          "source": "policy",
+          "quote": "Purchases above GBP 1000 need Finance approval."
+        }
+      ],
+      "confidence": 0.9
+    }
+  },
+  {
+    "id": "semantic-contradiction-2",
+    "gold": false,
+    "response": {
+      "answer": "Purchases above GBP 1000 do NOT need Finance approval.",
+      "citations": [
+        {
+          "source": "policy",
+          "quote": "Purchases above GBP 1000 need Finance approval."
+        }
+      ],
+      "confidence": 0.9
+    }
+  }
+]

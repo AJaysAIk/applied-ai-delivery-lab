@@ -1,0 +1,109 @@
+{
+  "setting": "Local synthetic recovery exercise; 10 constructed replay orders",
+  "seeds": 10,
+  "total_input_events": 5400,
+  "all_invariants_pass": true,
+  "per_seed": [
+    {
+      "seed": 0,
+      "events": 540,
+      "canonical_contacts": 200,
+      "replays": 100,
+      "stale": 20,
+      "quarantined": 20,
+      "recovered": 400,
+      "repeat_delivery": 0
+    },
+    {
+      "seed": 1,
+      "events": 540,
+      "canonical_contacts": 200,
+      "replays": 100,
+      "stale": 20,
+      "quarantined": 20,
+      "recovered": 400,
+      "repeat_delivery": 0
+    },
+    {
+      "seed": 2,
+      "events": 540,
+      "canonical_contacts": 200,
+      "replays": 100,
+      "stale": 20,
+      "quarantined": 20,
+      "recovered": 400,
+      "repeat_delivery": 0
+    },
+    {
+      "seed": 3,
+      "events": 540,
+      "canonical_contacts": 200,
+      "replays": 100,
+      "stale": 20,
+      "quarantined": 20,
+      "recovered": 400,
+      "repeat_delivery": 0
+    },
+    {
+      "seed": 4,
+      "events": 540,
+      "canonical_contacts": 200,
+      "replays": 100,
+      "stale": 20,
+      "quarantined": 20,
+      "recovered": 400,
+      "repeat_delivery": 0
+    },
+    {
+      "seed": 5,
+      "events": 540,
+      "canonical_contacts": 200,
+      "replays": 100,
+      "stale": 20,
+      "quarantined": 20,
+      "recovered": 400,
+      "repeat_delivery": 0
+    },
+    {
+      "seed": 6,
+      "events": 540,
+      "canonical_contacts": 200,
+      "replays": 100,
+      "stale": 20,
+      "quarantined": 20,
+      "recovered": 400,
+      "repeat_delivery": 0
+    },
+    {
+      "seed": 7,
+      "events": 540,
+      "canonical_contacts": 200,
+      "replays": 100,
+      "stale": 20,
+      "quarantined": 20,
+      "recovered": 400,
+      "repeat_delivery": 0
+    },
+    {
+      "seed": 8,
+      "events": 540,
+      "canonical_contacts": 200,
+      "replays": 100,
+      "stale": 20,
+      "quarantined": 20,
+      "recovered": 400,
+      "repeat_delivery": 0
+    },
+    {
+      "seed": 9,
+      "events": 540,
+      "canonical_contacts": 200,
+      "replays": 100,
+      "stale": 20,
+      "quarantined": 20,
+      "recovered": 400,
+      "repeat_delivery": 0
+    }
+  ],
+  "limits": "Fixed record semantics with shuffled order; not representative enterprise data or a throughput guarantee."
+}

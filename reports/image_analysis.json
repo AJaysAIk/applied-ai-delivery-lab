@@ -1,0 +1,15 @@
+{
+  "setting": "Synthetic bright blobs, four 4x4 squares plus one single-pixel speckle",
+  "retained_areas": [
+    16,
+    16,
+    16,
+    16
+  ],
+  "threshold_sensitivity": {
+    "128": 4,
+    "205": 3,
+    "225": 1
+  },
+  "limitation": "Simple thresholding is sensitive to intensity and touching objects. No real microscopy or biological validation."
+}
