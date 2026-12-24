@@ -33,3 +33,16 @@ jobs:
       - run: npm test
       - run: npm run build
       - run: npm run evidence
+  marketing:
+    runs-on: ubuntu-latest
+    env:
+      DBT_SEND_ANONYMOUS_USAGE_STATS: 'false'
+      DO_NOT_TRACK: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r marketing/requirements.txt
+      - run: python -m unittest marketing.test_ingest -v
+      - run: python marketing/verify.py

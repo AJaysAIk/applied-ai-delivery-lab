@@ -1,0 +1,18 @@
+{
+  "setting": "Synthetic daily campaign snapshots, local DuckDB, no attribution model",
+  "input_rows": 105,
+  "exact_replays": 10,
+  "late_corrections": 1,
+  "canonical_rows": 91,
+  "quarantined_rows": 3,
+  "dbt_tests_passed": 10,
+  "repeat_build_identical": true,
+  "injected_one_penny_error_detected": true,
+  "rebuild_repaired_error": true,
+  "total_spend_pence": 135250,
+  "limits": [
+    "No cloud deployment",
+    "No real advertiser data",
+    "Observed ratios are not causal ROAS or incremental effect"
+  ]
+}

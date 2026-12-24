@@ -1,0 +1,21 @@
+version: 2
+models:
+  - name: stg_campaigns
+    description: Latest valid daily snapshot per campaign, after exact replay deduplication.
+    columns:
+      - name: event_id
+        data_tests: [not_null, unique]
+      - name: campaign_id
+        data_tests: [not_null]
+      - name: currency
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['GBP']
+  - name: campaign_daily
+    description: Observed daily ratios; no causal attribution or budget optimisation.
+    columns:
+      - name: campaign_id
+        data_tests: [not_null]
+      - name: day
+        data_tests: [not_null]

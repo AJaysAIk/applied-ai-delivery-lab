@@ -1,5 +1,7 @@
 # Applied AI Delivery Lab
 
+New: [Marketing Pipeline Lab](marketing/) adds a Python/dbt/DuckDB data pipeline with synthetic campaign snapshots, duplicate handling, late corrections, reconciliation and injected-failure verification.
+
 Two runnable demonstrations of the work around an AI deployment: getting business data and workflows right, and building a reliable typed application around a simulated device.
 
 **Independent portfolio project. All contacts, suppliers, reviewer labels, device events and images are synthetic.** No employer affiliation, customer deployment, physical lab, clinical validation or commercial savings is implied.
