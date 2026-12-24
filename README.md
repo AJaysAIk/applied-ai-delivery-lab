@@ -1,5 +1,7 @@
 # Applied AI Delivery Lab
 
+New: [Tender Evidence Lab](tender/) adds source-version checks, missing-evidence handling and simulated review/sign-off for fictional tender requirements. No live LLM or real certification is implied.
+
 New: [Marketing Pipeline Lab](marketing/) adds a Python/dbt/DuckDB data pipeline with synthetic campaign snapshots, duplicate handling, late corrections, reconciliation and injected-failure verification.
 
 Two runnable demonstrations of the work around an AI deployment: getting business data and workflows right, and building a reliable typed application around a simulated device.

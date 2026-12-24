@@ -17,6 +17,8 @@ jobs:
       - run: python -m enterprise.run
       - run: python -m enterprise.stress
       - run: python -m enterprise.image_analysis
+      - run: python -m unittest tender.test_workflow -v
+      - run: python -m tender.run
   device:
     runs-on: ubuntu-latest
     defaults:
